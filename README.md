@@ -26,8 +26,8 @@ Course materials at our university are spread across emails, messaging groups, U
 ## Team Reflection
 
 This project helped us understand how GitHub supports teamwork and collaboration.
-Creating issues helped us divide tasks and track our progress.
-Working with branches allowed us to make changes independently.
-Pull Requests gave us an opportunity to review each other's work.
-We learned the importance of clear communication and reviewing changes before merging.
-In future projects, we will organise tasks early and integrate our changes regularly.
+Creating Issues helped us divide tasks and organise our work.
+We learned how to create branches, make commits, and open Pull Requests.
+Writing and editing project documentation was the easiest step for us.
+Reviewing changes and understanding the Pull Request process was the most challenging step.
+Overall, we learned the importance of communication, peer reviews, and merging changes carefully.
