@@ -23,3 +23,11 @@ Course materials at our university are spread across emails, messaging groups, U
 - Students can easily find updated course materials in one place.
 - Lecturers save time by avoiding repeated file sharing.
 - Learning resources remain accessible anytime and from different devices.
+## Team Reflection
+
+This project helped us understand how GitHub supports teamwork and collaboration.
+Creating issues helped us divide tasks and track our progress.
+Working with branches allowed us to make changes independently.
+Pull Requests gave us an opportunity to review each other's work.
+We learned the importance of clear communication and reviewing changes before merging.
+In future projects, we will organise tasks early and integrate our changes regularly.
